@@ -2,15 +2,15 @@
 
 This is a **complete click-by-click guide** to using BridgePOS from scratch — starting from signing up a business on the website, setting up and managing everything from the **Super Admin** panel, creating all staff roles, and testing every business feature with copy-paste data and exact expected results (`Verify`).
 
-- **Website URL:** `http://localhost:3000` (or your live BridgePOS URL)
+- **Website URL:** `http://qxueguhc5hlicwc1fbz9x8b3.57.129.141.134.sslip.io` (or your live BridgePOS URL)
 - **Super Admin Login:** `superadmin` (or `superadmin@bridgepos.com`) | Password: `SuperAdmin@2026`
 
 ---
 
 ## Step 1: Open the Website, Sign Up a Business & Log In
 
-### 1.1 Explore the Homepage (`http://localhost:3000`)
-1. Open `http://localhost:3000` in your browser.
+### 1.1 Explore the Homepage (`http://qxueguhc5hlicwc1fbz9x8b3.57.129.141.134.sslip.io`)
+1. Open `http://qxueguhc5hlicwc1fbz9x8b3.57.129.141.134.sslip.io` in your browser.
 2. Check the top bar: **`Product tour`**, **`Features`**, **`Industries`** (all 6 business models), **`Pricing`**, **`FAQ`**, plus **Language Switcher**, **Font Size (`A-`/`A+`)**, and **Light / Dark Theme** (verify the logo swaps cleanly between `logo.png` and `logo-light.webp` with a subtle header border).
 
 ### 1.2 How a Trader Signs Up a New Business (`/#signup`)
@@ -30,7 +30,7 @@ This is a **complete click-by-click guide** to using BridgePOS from scratch — 
 
 ## Step 2: Super Admin Setup & Managing All Businesses
 
-Open a fresh tab (or sign out), go to `http://localhost:3000/#login`, and sign in with **`superadmin`** / **`SuperAdmin@2026`**.
+Open a fresh tab (or sign out), go to `http://qxueguhc5hlicwc1fbz9x8b3.57.129.141.134.sslip.io/#login`, and sign in with **`superadmin`** / **`SuperAdmin@2026`**.
 
 ### 2.1 Platform Setup (7 Dedicated Super Admin Sidebar Pages)
 In the left sidebar under **Platform**, every management area now has its own dedicated page:
